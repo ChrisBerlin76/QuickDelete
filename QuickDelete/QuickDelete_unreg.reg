@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+; Remove "Quick delete (Recycle Bin)" for FILES
+[-HKEY_CLASSES_ROOT\*\shell\QuickDeleteRecycle]
+
+; Remove "Quick delete (Permanent)" for FILES
+[-HKEY_CLASSES_ROOT\*\shell\QuickDeletePermanent]
+
+; Remove "Quick delete (Recycle Bin)" for FOLDERS
+[-HKEY_CLASSES_ROOT\Directory\shell\QuickDeleteRecycle]
+
+; Remove "Quick delete (Permanent)" for FOLDERS
+[-HKEY_CLASSES_ROOT\Directory\shell\QuickDeletePermanent]

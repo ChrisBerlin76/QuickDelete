@@ -1,0 +1,32 @@
+Windows Registry Editor Version 5.00
+
+; two menu items (Recycle Bin vs Permanent)
+; Files
+[HKEY_CLASSES_ROOT\*\shell\QuickDeleteRecycle]
+@="Quick delete (Recycle Bin)"
+"Icon"="C:\\progs\\QuickDelete\\QuickDelete.exe"
+
+[HKEY_CLASSES_ROOT\*\shell\QuickDeleteRecycle\command]
+@="\"C:\\progs\\QuickDelete\\QuickDelete.exe\" \"%1\" --silent"
+
+[HKEY_CLASSES_ROOT\*\shell\QuickDeletePermanent]
+@="Quick delete (Permanent)"
+"Icon"="C:\\progs\\QuickDelete\\QuickDelete.exe"
+
+[HKEY_CLASSES_ROOT\*\shell\QuickDeletePermanent\command]
+@="\"C:\\progs\\QuickDelete\\QuickDelete.exe\" \"%1\" --silent --permanent"
+
+; Folders
+[HKEY_CLASSES_ROOT\Directory\shell\QuickDeleteRecycle]
+@="Quick delete (Recycle Bin)"
+"Icon"="C:\\progs\\QuickDelete\\QuickDelete.exe"
+
+[HKEY_CLASSES_ROOT\Directory\shell\QuickDeleteRecycle\command]
+@="\"C:\\progs\\QuickDelete\\QuickDelete.exe\" \"%1\" --silent"
+
+[HKEY_CLASSES_ROOT\Directory\shell\QuickDeletePermanent]
+@="Quick delete (Permanent)"
+"Icon"="C:\\progs\\QuickDelete\\QuickDelete.exe"
+
+[HKEY_CLASSES_ROOT\Directory\shell\QuickDeletePermanent\command]
+@="\"C:\\progs\\QuickDelete\\QuickDelete.exe\" \"%1\" --silent --permanent"
